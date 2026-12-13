@@ -105,7 +105,7 @@ def _app_link(url: str, slug: str) -> str:
     if path.endswith(".md") and "/" not in path:
         return f"#learn/{path[:-3]}" + (f"/{anchor}" if anchor else "")
     # anything else in the repository: point at it on GitHub
-    return f"https://github.com/ODINcommons/IoW-pilot/blob/main/bowsim/src/bowsim/wiki/{url}"
+    return f"https://github.com/SeaWizard-ODIN/bowsim/blob/main/src/bowsim/wiki/{url}"
 
 
 def render_page(slug: str, wiki: Path = WIKI, img_url: str = "/wiki/img/") -> dict:
