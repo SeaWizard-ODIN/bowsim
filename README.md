@@ -595,6 +595,6 @@ against chronograph and draw-board measurements.
 
 ## Licence
 
-Part of the ODINcommons/IoW-pilot repository and released under that
-repository's **CC BY-SA 4.0** licence (see `../LICENSE`). Developed with AI
-assistance (Claude Code).
+Released under **CC BY-SA 4.0** (see `LICENSE`). Originally developed in the
+ODINcommons/IoW-pilot repository (github.com/ODINcommons/IoW-pilot), whose
+history this repository carries. Developed with AI assistance (Claude Code).

@@ -977,7 +977,7 @@ def plan_html(data: dict, figs: Dict[str, str]) -> str:
              "approach the targets gradually and measure as you go. This plan is not a guarantee of safety or "
              "performance; you build and shoot at your own risk.</p>"
              f"<p><strong>Licence.</strong> {_e(LICENCE)} Attribution: <em>bowsim</em>, "
-             "ODINcommons/IoW-pilot (github.com/ODINcommons/IoW-pilot), design "
+             "bowsim (github.com/SeaWizard-ODIN/bowsim), originally developed in ODINcommons/IoW-pilot (github.com/ODINcommons/IoW-pilot), design "
              f"<em>{_e(d['name'])}</em> ({data['design_id']}). Keep this notice with every copy.</p>"
              "<p><em>This document is licensed under CC BY-SA 4.0. Fork it, adapt it, translate it. "
              "Carry the attribution.</em></p></footer>")
